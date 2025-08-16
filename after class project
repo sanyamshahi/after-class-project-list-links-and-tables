@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>activity1</title>
+    </head>
+    <body>
+        <h1>link,lists and tables</h1>
+        <h2>1.links</h2>
+       <mark><a href="https://www.google.com">google</a></mark><br>
+    <a href="https://www.youtube.com">youtube</a><br>
+    <a href="https://www.amazom.com">amazon</a>
+    <h2>2.tables</h2>
+    <table border="5" >
+        <tr bgcolor="aqua">
+            <th>company</th>
+            <th>contact</th>
+            <th>country</th>
+        </tr>
+        <tr bgcolor="yellow">
+            <td>Amazon</td>
+            <td>988483823</td>
+            <td>USA</td>
+        </tr>
+        <tr bgcolor="pink">
+            <td>WaiWai</td>
+            <td>984098093</td>
+            <td>Nepal</td>
+        </tr>
+        <tr bgcolor="green">
+            <td>maggie</td>
+            <td>978695475</td>
+            <td>India</td>
+        </tr>
+    </table>
+    <h2>3.lists</h2>
+    <list>
+<ol>
+    <li>mango</li>
+    <li>apple</li>
+    <li>banana</li>
+    <li>pineapple</li>
+    <li>custard apple</li>
+</ol>
+<ul type="square">
+    <li>Nepal</li>
+    <li>India</li>
+<li>Canada</li>
+<li>USA</li>
+<li>london</li>
+</ul>
+<dl>
+    <dt>mango:</dt><dd>It is the king of fruits</dd>
+    <dt>banana:</dt><dd>its the worlds most popular fruit</dd>
+    <dt>tiger:</dt><dd>it is one of the most dangerous big cats</dd>
+</dl>
+    </list>
+    </body>
+</html>
